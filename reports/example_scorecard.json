@@ -1,0 +1,272 @@
+{
+  "call_id": "CALL-00001",
+  "agent_id": "A02",
+  "agent_name": "Tomas Brecken",
+  "engine": "offline-rules",
+  "score": 45.0,
+  "critical_fail": true,
+  "final_score": 0.0,
+  "criteria": {
+    "greeting": {
+      "name": "greeting",
+      "met": true,
+      "weight": 10,
+      "evidence": [
+        {
+          "turn_index": 0,
+          "timestamp": "00:00",
+          "speaker": "AGENT",
+          "quote": "Morning! You're through to the Quillfern Mutual claims team, my name's Tomas."
+        }
+      ],
+      "note": ""
+    },
+    "identity_verification": {
+      "name": "identity_verification",
+      "met": true,
+      "weight": 20,
+      "evidence": [
+        {
+          "turn_index": 2,
+          "timestamp": "00:18",
+          "speaker": "AGENT",
+          "quote": "Can you confirm the first line of your address and your date of birth for me?"
+        }
+      ],
+      "note": ""
+    },
+    "empathy": {
+      "name": "empathy",
+      "met": false,
+      "weight": 15,
+      "evidence": [],
+      "note": "No empathy statement detected."
+    },
+    "disclosure": {
+      "name": "disclosure",
+      "met": false,
+      "weight": 15,
+      "evidence": [],
+      "note": "Recording disclosure not read."
+    },
+    "hold_etiquette": {
+      "name": "hold_etiquette",
+      "met": false,
+      "weight": 10,
+      "evidence": [
+        {
+          "turn_index": 9,
+          "timestamp": "02:15",
+          "speaker": "AGENT",
+          "quote": "Right, I'm back."
+        },
+        {
+          "turn_index": 7,
+          "timestamp": "00:48",
+          "speaker": "AGENT",
+          "quote": "Would you mind if I place you on a brief hold while I check with the claims team?"
+        }
+      ],
+      "note": "no thank-you after the hold"
+    },
+    "resolution_confirmation": {
+      "name": "resolution_confirmation",
+      "met": true,
+      "weight": 15,
+      "evidence": [
+        {
+          "turn_index": 12,
+          "timestamp": "02:30",
+          "speaker": "AGENT",
+          "quote": "Does that fully resolve your question today?"
+        }
+      ],
+      "note": ""
+    },
+    "closing": {
+      "name": "closing",
+      "met": false,
+      "weight": 15,
+      "evidence": [
+        {
+          "turn_index": 14,
+          "timestamp": "02:37",
+          "speaker": "AGENT",
+          "quote": "Okay, bye."
+        }
+      ],
+      "note": "No branded/polite closing."
+    }
+  },
+  "compliance": {
+    "disclosure_timely": {
+      "name": "disclosure_timely",
+      "passed": false,
+      "severity": "critical",
+      "evidence": [],
+      "note": "Disclosure never read."
+    },
+    "verified_before_account_details": {
+      "name": "verified_before_account_details",
+      "passed": true,
+      "severity": "critical",
+      "evidence": [
+        {
+          "turn_index": 2,
+          "timestamp": "00:18",
+          "speaker": "AGENT",
+          "quote": "Can you confirm the first line of your address and your date of birth for me?"
+        },
+        {
+          "turn_index": 5,
+          "timestamp": "00:39",
+          "speaker": "AGENT",
+          "quote": "I can see your policy renews on the 28th of March and the premium is $137.35 a month."
+        }
+      ],
+      "note": ""
+    },
+    "no_prohibited_promise": {
+      "name": "no_prohibited_promise",
+      "passed": true,
+      "severity": "major",
+      "evidence": [],
+      "note": ""
+    }
+  },
+  "metrics": {
+    "duration_s": 166.8,
+    "agent_talk_s": 43.3,
+    "customer_talk_s": 21.1,
+    "agent_talk_ratio": 0.672,
+    "agent_interruptions": 0,
+    "customer_interruptions": 0,
+    "silence_events": 2,
+    "silence_total_s": 15.6,
+    "longest_silence_s": 8.0,
+    "hold_events": 1,
+    "hold_total_s": 77.5
+  },
+  "redactions": {
+    "count": 0,
+    "by_type": {
+      "PHONE": 0,
+      "EMAIL": 0,
+      "CARD": 0
+    }
+  },
+  "redacted_transcript": [
+    {
+      "ts": "00:00",
+      "start": 0.0,
+      "end": 4.78,
+      "speaker": "AGENT",
+      "text": "Morning! You're through to the Quillfern Mutual claims team, my name's Tomas."
+    },
+    {
+      "ts": "00:05",
+      "start": 5.08,
+      "end": 10.09,
+      "speaker": "CUSTOMER",
+      "text": "I was charged twice this month and I want to sort it out."
+    },
+    {
+      "ts": "00:18",
+      "start": 18.12,
+      "end": 25.19,
+      "speaker": "AGENT",
+      "text": "Can you confirm the first line of your address and your date of birth for me?"
+    },
+    {
+      "ts": "00:26",
+      "start": 26.25,
+      "end": 33.77,
+      "speaker": "CUSTOMER",
+      "text": "Sure, it's Rowan Ivesdale, born the 23rd of July 1979, and the policy number is QM 3511 6155 9407 8161."
+    },
+    {
+      "ts": "00:35",
+      "start": 34.74,
+      "end": 38.32,
+      "speaker": "AGENT",
+      "text": "Great, thank you, I've verified the account."
+    },
+    {
+      "ts": "00:39",
+      "start": 38.89,
+      "end": 45.86,
+      "speaker": "AGENT",
+      "text": "I can see your policy renews on the 28th of March and the premium is $137.35 a month."
+    },
+    {
+      "ts": "00:47",
+      "start": 46.53,
+      "end": 47.25,
+      "speaker": "AGENT",
+      "text": "Noted."
+    },
+    {
+      "ts": "00:48",
+      "start": 47.76,
+      "end": 55.3,
+      "speaker": "AGENT",
+      "text": "Would you mind if I place you on a brief hold while I check with the claims team?"
+    },
+    {
+      "ts": "00:56",
+      "start": 56.21,
+      "end": 57.1,
+      "speaker": "CUSTOMER",
+      "text": "Sure."
+    },
+    {
+      "ts": "02:15",
+      "start": 134.57,
+      "end": 136.07,
+      "speaker": "AGENT",
+      "text": "Right, I'm back."
+    },
+    {
+      "ts": "02:17",
+      "start": 136.53,
+      "end": 141.11,
+      "speaker": "CUSTOMER",
+      "text": "Sorry, can I just ask, how long will this take?"
+    },
+    {
+      "ts": "02:22",
+      "start": 142.31,
+      "end": 149.23,
+      "speaker": "AGENT",
+      "text": "I've refunded the duplicate charge, it should be back on your card in three to five days."
+    },
+    {
+      "ts": "02:30",
+      "start": 150.11,
+      "end": 153.31,
+      "speaker": "AGENT",
+      "text": "Does that fully resolve your question today?"
+    },
+    {
+      "ts": "02:34",
+      "start": 154.04,
+      "end": 156.4,
+      "speaker": "CUSTOMER",
+      "text": "Yeah, that covers it."
+    },
+    {
+      "ts": "02:37",
+      "start": 157.48,
+      "end": 158.47,
+      "speaker": "AGENT",
+      "text": "Okay, bye."
+    },
+    {
+      "ts": "02:46",
+      "start": 166.08,
+      "end": 166.85,
+      "speaker": "CUSTOMER",
+      "text": "Cheers."
+    }
+  ]
+}

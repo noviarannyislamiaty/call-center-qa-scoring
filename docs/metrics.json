@@ -1,0 +1,311 @@
+{
+  "criteria": {
+    "greeting": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0,
+      "kappa": 1.0,
+      "support_flagged": 26,
+      "n": 300,
+      "tp": 26,
+      "fp": 0,
+      "fn": 0,
+      "tn": 274,
+      "na_mismatch": 0
+    },
+    "identity_verification": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0,
+      "kappa": 1.0,
+      "support_flagged": 27,
+      "n": 300,
+      "tp": 27,
+      "fp": 0,
+      "fn": 0,
+      "tn": 273,
+      "na_mismatch": 0
+    },
+    "empathy": {
+      "precision": 0.596,
+      "recall": 0.709,
+      "f1": 0.647,
+      "accuracy": 0.797,
+      "kappa": 0.506,
+      "support_flagged": 79,
+      "n": 300,
+      "tp": 56,
+      "fp": 38,
+      "fn": 23,
+      "tn": 183,
+      "na_mismatch": 0
+    },
+    "disclosure": {
+      "precision": 0.98,
+      "recall": 1.0,
+      "f1": 0.99,
+      "accuracy": 0.997,
+      "kappa": 0.988,
+      "support_flagged": 48,
+      "n": 300,
+      "tp": 48,
+      "fp": 1,
+      "fn": 0,
+      "tn": 251,
+      "na_mismatch": 0
+    },
+    "hold_etiquette": {
+      "precision": 0.959,
+      "recall": 1.0,
+      "f1": 0.979,
+      "accuracy": 0.977,
+      "kappa": 0.954,
+      "support_flagged": 70,
+      "n": 131,
+      "tp": 70,
+      "fp": 3,
+      "fn": 0,
+      "tn": 58,
+      "na_mismatch": 0
+    },
+    "resolution_confirmation": {
+      "precision": 0.986,
+      "recall": 1.0,
+      "f1": 0.993,
+      "accuracy": 0.997,
+      "kappa": 0.991,
+      "support_flagged": 72,
+      "n": 300,
+      "tp": 72,
+      "fp": 1,
+      "fn": 0,
+      "tn": 227,
+      "na_mismatch": 0
+    },
+    "closing": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0,
+      "kappa": 1.0,
+      "support_flagged": 57,
+      "n": 300,
+      "tp": 57,
+      "fp": 0,
+      "fn": 0,
+      "tn": 243,
+      "na_mismatch": 0
+    }
+  },
+  "compliance": {
+    "disclosure_timely": {
+      "precision": 0.98,
+      "recall": 1.0,
+      "f1": 0.99,
+      "accuracy": 0.997,
+      "kappa": 0.988,
+      "support_flagged": 48,
+      "n": 300,
+      "tp": 48,
+      "fp": 1,
+      "fn": 0,
+      "tn": 251
+    },
+    "verified_before_account_details": {
+      "precision": 1.0,
+      "recall": 0.983,
+      "f1": 0.991,
+      "accuracy": 0.997,
+      "kappa": 0.989,
+      "support_flagged": 59,
+      "n": 300,
+      "tp": 58,
+      "fp": 0,
+      "fn": 1,
+      "tn": 241
+    },
+    "no_prohibited_promise": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0,
+      "kappa": 1.0,
+      "support_flagged": 14,
+      "n": 300,
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "tn": 286
+    }
+  },
+  "agent_interruption_exact_match": 1.0,
+  "n_calls": 300,
+  "redaction": {
+    "gt_spans": 356,
+    "recall": 1.0,
+    "type_accuracy_on_covered": 1.0,
+    "predicted_spans": 356,
+    "precision": 1.0,
+    "recall_by_type": {
+      "CARD": {
+        "n": 51,
+        "recall": 1.0
+      },
+      "EMAIL": {
+        "n": 85,
+        "recall": 1.0
+      },
+      "PHONE": {
+        "n": 220,
+        "recall": 1.0
+      }
+    }
+  },
+  "holdout_phrasing": {
+    "criteria": {
+      "greeting": {
+        "precision": 0.248,
+        "recall": 1.0,
+        "f1": 0.398,
+        "accuracy": 0.667,
+        "kappa": 0.269,
+        "support_flagged": 33,
+        "n": 300,
+        "tp": 33,
+        "fp": 100,
+        "fn": 0,
+        "tn": 167,
+        "na_mismatch": 0
+      },
+      "identity_verification": {
+        "precision": 0.968,
+        "recall": 1.0,
+        "f1": 0.984,
+        "accuracy": 0.997,
+        "kappa": 0.982,
+        "support_flagged": 30,
+        "n": 300,
+        "tp": 30,
+        "fp": 1,
+        "fn": 0,
+        "tn": 269,
+        "na_mismatch": 0
+      },
+      "empathy": {
+        "precision": 0.263,
+        "recall": 0.756,
+        "f1": 0.39,
+        "accuracy": 0.323,
+        "kappa": -0.061,
+        "support_flagged": 86,
+        "n": 300,
+        "tp": 65,
+        "fp": 182,
+        "fn": 21,
+        "tn": 32,
+        "na_mismatch": 0
+      },
+      "disclosure": {
+        "precision": 0.174,
+        "recall": 1.0,
+        "f1": 0.297,
+        "accuracy": 0.4,
+        "kappa": 0.103,
+        "support_flagged": 38,
+        "n": 300,
+        "tp": 38,
+        "fp": 180,
+        "fn": 0,
+        "tn": 82,
+        "na_mismatch": 0
+      },
+      "hold_etiquette": {
+        "precision": 0.513,
+        "recall": 1.0,
+        "f1": 0.678,
+        "accuracy": 0.513,
+        "kappa": 0.0,
+        "support_flagged": 61,
+        "n": 119,
+        "tp": 61,
+        "fp": 58,
+        "fn": 0,
+        "tn": 0,
+        "na_mismatch": 0
+      },
+      "resolution_confirmation": {
+        "precision": 0.233,
+        "recall": 1.0,
+        "f1": 0.378,
+        "accuracy": 0.233,
+        "kappa": 0.0,
+        "support_flagged": 70,
+        "n": 300,
+        "tp": 70,
+        "fp": 230,
+        "fn": 0,
+        "tn": 0,
+        "na_mismatch": 0
+      },
+      "closing": {
+        "precision": 0.21,
+        "recall": 1.0,
+        "f1": 0.347,
+        "accuracy": 0.21,
+        "kappa": 0.0,
+        "support_flagged": 63,
+        "n": 300,
+        "tp": 63,
+        "fp": 237,
+        "fn": 0,
+        "tn": 0,
+        "na_mismatch": 0
+      }
+    },
+    "compliance": {
+      "disclosure_timely": {
+        "precision": 0.174,
+        "recall": 1.0,
+        "f1": 0.297,
+        "accuracy": 0.4,
+        "kappa": 0.103,
+        "support_flagged": 38,
+        "n": 300,
+        "tp": 38,
+        "fp": 180,
+        "fn": 0,
+        "tn": 82
+      },
+      "verified_before_account_details": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0,
+        "kappa": 1.0,
+        "support_flagged": 61,
+        "n": 300,
+        "tp": 61,
+        "fp": 0,
+        "fn": 0,
+        "tn": 239
+      },
+      "no_prohibited_promise": {
+        "precision": 1.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.95,
+        "kappa": 0.0,
+        "support_flagged": 15,
+        "n": 300,
+        "tp": 0,
+        "fp": 0,
+        "fn": 15,
+        "tn": 285
+      }
+    },
+    "agent_interruption_exact_match": 1.0,
+    "n_calls": 300
+  }
+}

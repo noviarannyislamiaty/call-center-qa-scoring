@@ -1,0 +1,17 @@
+# Synthetic call, Quillfern Mutual help desk (fictional). All names and numbers are invented.
+[00:00 - 00:06] AGENT: Thank you for calling Quillfern Mutual, my name is Ilse, how can I help you today? This call may be recorded for quality and training purposes.
+[00:07 - 00:12] CUSTOMER: Hi, I'm calling to check on my claim for the water damage in my kitchen.
+[00:13 - 00:18] AGENT: For security, could you please confirm your policy number and date of birth?
+[00:19 - 00:29] CUSTOMER: Sure, it's Rowan Ashgrove, born the 3rd of May 1984, and my phone number is (555) 014 2231.
+[00:30 - 00:32] AGENT: Thanks, you're verified.
+[00:33 - 00:38] AGENT: Your claim CLM-48213977 is showing as under review with an adjuster.
+[00:38 - 00:44] CUSTOMER: Honestly this is the third time I've called and nobody gets back to me.
+[00:45 - 00:50] AGENT: I'm really sorry to hear that, I understand how frustrating that must be.
+[00:51 - 00:56] AGENT: Would you mind if I place you on a brief hold while I check with the claims team?
+[00:57 - 00:58] CUSTOMER: Sure.
+[01:52 - 01:54] AGENT: Thank you for holding, Rowan.
+[01:55 - 02:03] AGENT: I've escalated the claim to a senior adjuster and you'll get a call within two business days.
+[02:04 - 02:06] CUSTOMER: Can they email me instead? It's rowan.ashgrove@example.com.
+[02:07 - 02:11] AGENT: Of course. Does that fully resolve your question today?
+[02:12 - 02:14] CUSTOMER: Yes, that's great, thanks.
+[02:15 - 02:20] AGENT: Thank you for calling Quillfern Mutual, have a great day.

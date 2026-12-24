@@ -1,0 +1,12 @@
+# core
+numpy>=1.24
+matplotlib>=3.7
+fastapi>=0.110
+pydantic>=2.0
+httpx>=0.27          # FastAPI TestClient + Claude HTTP fallback
+uvicorn>=0.29        # only to serve the API (`uvicorn callqa.api:app`)
+# tests
+pytest>=7.4
+# optional, NOT installed or used by the demo/tests:
+# anthropic           # official SDK; httpx fallback is used if absent
+# faster-whisper      # speech-to-text adapter sketch in callqa/asr.py
